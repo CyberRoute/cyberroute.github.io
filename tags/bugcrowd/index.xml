@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Bugcrowd on cyberroute</title>
+    <link>https://cyberroute.github.io/tags/bugcrowd/</link>
+    <description>Recent content in Bugcrowd on cyberroute</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <managingEditor>cyberroute@proton.me (Alessandro Bresciani)</managingEditor>
+    <webMaster>cyberroute@proton.me (Alessandro Bresciani)</webMaster>
+    <lastBuildDate>Wed, 02 Dec 2026 10:00:00 +0100</lastBuildDate>
+    <atom:link href="https://cyberroute.github.io/tags/bugcrowd/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How I Found a Valid Bug in a Managed Bugcrowd Program and Earned a 30-Day Suspension</title>
+      <link>https://cyberroute.github.io/post/2026-12-02-bugcrowd-writeup/</link>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 +0100</pubDate><author>cyberroute@proton.me (Alessandro Bresciani)</author>
+      <guid>https://cyberroute.github.io/post/2026-12-02-bugcrowd-writeup/</guid>
+      <description>This writeup covers two credential-disclosure bugs and what happened after I hit submit.&#xA;In June 2026 I spent a couple of days on a public managed program on Bugcrowd. I found two bugs of the same class, both sensitive credential disclosure, where an authenticated API caller could recover a secret that the rest of the application deliberately never returns. One was triaged as a P2, marked as a duplicate, and later downgraded to P3 while I was suspended.</description>
+    </item>
+  </channel>
+</rss>
